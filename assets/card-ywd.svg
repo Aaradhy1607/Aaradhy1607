@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 232" width="100%" role="img" aria-label="YwD — Student-First Rental and Recommerce Marketplace">
+  <defs>
+    <linearGradient id="bgYWD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#191116"/>
+    </linearGradient>
+    <radialGradient id="glowYWD" cx="88%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="556" height="228" rx="12" fill="url(#bgYWD)" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="2" y="2" width="556" height="228" rx="12" fill="url(#glowYWD)"/>
+  <rect x="28" y="2" width="504" height="2.5" rx="1.25" fill="#F97316"/>
+
+  <!-- HUD Corner Brackets -->
+  <path d="M 12 28 L 12 12 L 28 12" fill="none" stroke="#F97316" stroke-width="1.8"/>
+  <path d="M 532 12 L 548 12 L 548 28" fill="none" stroke="#22D3EE" stroke-width="1.8"/>
+  <path d="M 12 204 L 12 220 L 28 220" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 532 220 L 548 220 L 548 204" fill="none" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Telemetry Header -->
+  <rect x="26" y="22" width="188" height="23" rx="5" fill="#2A1810" stroke="#F97316" stroke-width="1"/>
+  <text x="120" y="37" text-anchor="middle" fill="#FED7AA" font-family="'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600">LOG-02 // LIVE PRODUCT</text>
+  <text x="532" y="37" text-anchor="end" fill="#22D3EE" font-family="'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600">ywd-topaz.vercel.app ↗</text>
+
+  <!-- Title -->
+  <text x="26" y="80" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="23.5" font-weight="700">YwD — Own Less. Experience More.</text>
+
+  <!-- Description -->
+  <text x="26" y="110" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.8">
+    Student-first rental &amp; recommerce marketplace with escrow protection,
+  </text>
+  <text x="26" y="131" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.8">
+    cryptographic dual-OTP handovers &amp; anonymous peer relay aliases.
+  </text>
+
+  <!-- Divider -->
+  <line x1="26" y1="154" x2="532" y2="154" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Tech Pills -->
+  <g transform="translate(26, 170)" font-family="'Fira Code', Consolas, monospace" font-size="11" fill="#CBD5E1">
+    <rect x="0" y="0" width="96" height="27" rx="5" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="48" y="17.5" text-anchor="middle">Next.js 15</text>
+
+    <rect x="106" y="0" width="100" height="27" rx="5" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="156" y="17.5" text-anchor="middle">TypeScript</text>
+
+    <rect x="216" y="0" width="74" height="27" rx="5" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="253" y="17.5" text-anchor="middle">Prisma</text>
+
+    <rect x="300" y="0" width="134" height="27" rx="5" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="367" y="17.5" text-anchor="middle">PostgreSQL · Neon</text>
+  </g>
+</svg>

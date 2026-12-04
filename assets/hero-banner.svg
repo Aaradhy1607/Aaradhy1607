@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" role="img" aria-label="AARADHY SHARMA — Futuristic AI/ML Engineering Command Centre">
+  <defs>
+    <linearGradient id="spaceBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040712"/>
+      <stop offset="50%" stop-color="#091026"/>
+      <stop offset="100%" stop-color="#130E2A"/>
+    </linearGradient>
+
+    <radialGradient id="holoViolet" cx="80%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#040712" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="holoCyan" cx="18%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#040712" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="hudBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.1"/>
+      <stop offset="25%" stop-color="#7C3AED"/>
+      <stop offset="60%" stop-color="#22D3EE"/>
+      <stop offset="85%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="titleIce" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+
+    <pattern id="hudGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.65" stroke-opacity="0.48"/>
+      <circle cx="0" cy="0" r="0.9" fill="#334155" fill-opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect x="4" y="4" width="1192" height="352" rx="16" fill="url(#spaceBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="4" y="4" width="1192" height="352" rx="16" fill="url(#hudGrid)"/>
+  <rect x="4" y="4" width="1192" height="352" rx="16" fill="url(#holoViolet)"/>
+  <rect x="4" y="4" width="1192" height="352" rx="16" fill="url(#holoCyan)"/>
+
+  <!-- Top & Bottom HUD Beams -->
+  <rect x="64" y="4" width="1072" height="2.5" rx="1.25" fill="url(#hudBeam)"/>
+  <rect x="64" y="353.5" width="1072" height="2" rx="1" fill="url(#hudBeam)" opacity="0.6"/>
+
+  <!-- Spacecraft HUD Corner Brackets -->
+  <g fill="none" stroke-width="2.2" stroke-linecap="square">
+    <!-- Top-Left -->
+    <path d="M 18 42 L 18 18 L 42 18" stroke="#22D3EE"/>
+    <!-- Top-Right -->
+    <path d="M 1158 18 L 1182 18 L 1182 42" stroke="#8B5CF6"/>
+    <!-- Bottom-Left -->
+    <path d="M 18 318 L 18 342 L 42 342" stroke="#8B5CF6"/>
+    <!-- Bottom-Right -->
+    <path d="M 1158 342 L 1182 342 L 1182 318" stroke="#F97316"/>
+  </g>
+
+  <!-- Top Telemetry Bar -->
+  <g font-family="'Fira Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#64748B">
+    <text x="54" y="34">CMD.CTR // <tspan fill="#22D3EE">AARADHY1607</tspan></text>
+    <text x="600" y="34" text-anchor="middle">SECTOR // <tspan fill="#CBD5E1">USAR · GGSIPU</tspan></text>
+    <text x="1146" y="34" text-anchor="end">TELEMETRY // <tspan fill="#34D399">ONLINE</tspan></text>
+  </g>
+  <line x1="54" y1="45" x2="1146" y2="45" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Right Side: Holographic Orbital Command Core -->
+  <g transform="translate(960, 182)">
+    <!-- Outer Static Dashed Ring -->
+    <circle cx="0" cy="0" r="122" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 7"/>
+
+    <!-- Rotating Ring 1 (Clockwise) -->
+    <g>
+      <circle cx="0" cy="0" r="102" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-dasharray="48 18 14 18" stroke-opacity="0.75"/>
+      <circle cx="102" cy="0" r="4" fill="#A78BFA"/>
+      <circle cx="-102" cy="0" r="3.5" fill="#22D3EE"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Rotating Ring 2 (Counter-Clockwise) -->
+    <g>
+      <circle cx="0" cy="0" r="74" fill="none" stroke="#22D3EE" stroke-width="1.5" stroke-dasharray="32 14 8 14" stroke-opacity="0.8"/>
+      <circle cx="0" cy="-74" r="4" fill="#F97316"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Inner Ring & Crosshairs -->
+    <circle cx="0" cy="0" r="46" fill="#0B1228" fill-opacity="0.75" stroke="#475569" stroke-width="1"/>
+    <line x1="-58" y1="0" x2="-34" y2="0" stroke="#22D3EE" stroke-width="1.2" opacity="0.7"/>
+    <line x1="34" y1="0" x2="58" y2="0" stroke="#22D3EE" stroke-width="1.2" opacity="0.7"/>
+    <line x1="0" y1="-58" x2="0" y2="-34" stroke="#8B5CF6" stroke-width="1.2" opacity="0.7"/>
+    <line x1="0" y1="34" x2="0" y2="58" stroke="#8B5CF6" stroke-width="1.2" opacity="0.7"/>
+
+    <!-- Quantum Core Pulse -->
+    <circle cx="0" cy="0" r="18" fill="#7C3AED" fill-opacity="0.3">
+      <animate attributeName="r" values="14;24;14" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0.4;0.08;0.4" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="9" fill="#22D3EE" stroke="#040712" stroke-width="2.5"/>
+
+    <!-- Orbital Readout -->
+    <text x="0" y="140" text-anchor="middle" fill="#64748B" font-family="'Fira Code', Consolas, monospace" font-size="10" letter-spacing="1.4">NEURAL CORE // AIML-29</text>
+  </g>
+
+  <!-- Left Content: Command Identity -->
+  <!-- Status Pill -->
+  <g transform="translate(54, 72)">
+    <rect x="0" y="0" width="338" height="28" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#F97316">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="30" y="18" fill="#CBD5E1" font-family="'Fira Code', Consolas, monospace" font-size="11" letter-spacing="0.9">B.TECH AI &amp; ML · USAR GGSIPU · '29</text>
+  </g>
+
+  <!-- Main Name -->
+  <text x="54" y="160" fill="url(#titleIce)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="1.5">AARADHY SHARMA</text>
+
+  <!-- Identity Role Line -->
+  <text x="56" y="196" fill="#22D3EE" font-family="'Fira Code', Consolas, monospace" font-size="16" font-weight="600" letter-spacing="0.4">
+    AI/ML Engineer  ·  Full-Stack Developer  ·  Product Builder
+  </text>
+
+  <!-- Philosophy Tagline -->
+  <text x="56" y="228" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="17" font-weight="400">
+    Transforming ambitious ideas into intelligent systems &amp; real-world software.
+  </text>
+
+  <!-- HUD Discipline Modules -->
+  <g transform="translate(54, 254)" font-family="'Fira Code', Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="164" height="34" rx="6" fill="#1E1B4B" fill-opacity="0.85" stroke="#7C3AED" stroke-width="1"/>
+    <text x="82" y="21" text-anchor="middle" fill="#DDD6FE">APPLIED AI / ML</text>
+
+    <rect x="178" y="0" width="186" height="34" rx="6" fill="#083344" fill-opacity="0.85" stroke="#06B6D4" stroke-width="1"/>
+    <text x="271" y="21" text-anchor="middle" fill="#A5F3FC">FULL-STACK SYSTEMS</text>
+
+    <rect x="378" y="0" width="166" height="34" rx="6" fill="#2A1810" fill-opacity="0.85" stroke="#F97316" stroke-width="1"/>
+    <text x="461" y="21" text-anchor="middle" fill="#FED7AA">HACKATHON OPS</text>
+  </g>
+
+  <!-- Bottom Telemetry Bar -->
+  <line x1="54" y1="318" x2="1146" y2="318" stroke="#1E293B" stroke-width="1"/>
+  <g font-family="'Fira Code', Consolas, monospace" font-size="10.5" letter-spacing="1" fill="#64748B">
+    <text x="54" y="338">CGPA // <tspan fill="#CBD5E1">9.32</tspan></text>
+    <text x="600" y="338" text-anchor="middle">FOCUS // <tspan fill="#A78BFA">INTELLIGENT SYSTEMS · PRODUCT ENGINEERING</tspan></text>
+    <text x="1146" y="338" text-anchor="end">PROTOCOL // <tspan fill="#F97316">BUILD · LEARN · REPEAT</tspan></text>
+  </g>
+</svg>

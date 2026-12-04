@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 232" width="100%" role="img" aria-label="CodeSphere — Private Placement Cell and Assessment Platform">
+  <defs>
+    <linearGradient id="bgCS" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#121029"/>
+    </linearGradient>
+    <radialGradient id="glowCS" cx="88%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="556" height="228" rx="12" fill="url(#bgCS)" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="2" y="2" width="556" height="228" rx="12" fill="url(#glowCS)"/>
+  <rect x="28" y="2" width="504" height="2.5" rx="1.25" fill="#8B5CF6"/>
+
+  <!-- HUD Corner Brackets -->
+  <path d="M 12 28 L 12 12 L 28 12" fill="none" stroke="#8B5CF6" stroke-width="1.8"/>
+  <path d="M 532 12 L 548 12 L 548 28" fill="none" stroke="#22D3EE" stroke-width="1.8"/>
+  <path d="M 12 204 L 12 220 L 28 220" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 532 220 L 548 220 L 548 204" fill="none" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Telemetry Header -->
+  <rect x="26" y="22" width="188" height="23" rx="5" fill="#1E1B4B" stroke="#7C3AED" stroke-width="1"/>
+  <text x="120" y="37" text-anchor="middle" fill="#DDD6FE" font-family="'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600">LOG-01 // PRIVATE REPO</text>
+  <text x="532" y="37" text-anchor="end" fill="#64748B" font-family="'Fira Code', Consolas, monospace" font-size="10.5">DOMAIN: EDTECH · ASSESSMENTS</text>
+
+  <!-- Title -->
+  <text x="26" y="80" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="25" font-weight="700">CodeSphere</text>
+
+  <!-- Description -->
+  <text x="26" y="110" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.8">
+    University placement-cell &amp; assessment platform featuring student
+  </text>
+  <text x="26" y="131" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.8">
+    verification, Google OAuth, RBAC, coding workflows &amp; Gemini AI Lab.
+  </text>
+
+  <!-- Divider -->
+  <line x1="26" y1="154" x2="532" y2="154" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Tech Pills -->
+  <g transform="translate(26, 170)" font-family="'Fira Code', Consolas, monospace" font-size="11" fill="#CBD5E1">
+    <rect x="0" y="0" width="82" height="27" rx="5" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="41" y="17.5" text-anchor="middle">Next.js</text>
+
+    <rect x="92" y="0" width="74" height="27" rx="5" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="129" y="17.5" text-anchor="middle">Python</text>
+
+    <rect x="176" y="0" width="108" height="27" rx="5" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="230" y="17.5" text-anchor="middle">Gemini API</text>
+
+    <rect x="294" y="0" width="114" height="27" rx="5" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="351" y="17.5" text-anchor="middle">OAuth · RBAC</text>
+  </g>
+</svg>
